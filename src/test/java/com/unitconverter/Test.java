@@ -1,7 +1,7 @@
 package src.test.java.com.unitconverter;
 
-import Temperature.Fahrenheit;
-import Volume.CubicMeter;
+import conversion.temperature.Fahrenheit;
+import conversion.volume.CubicMeter;
 
 public class Test {
     public static void main(String[] args) {

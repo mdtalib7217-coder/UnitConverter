@@ -1,4 +1,4 @@
-package Temperature;
+package conversion.temperature;
 
 public class Fahrenheit {
 

@@ -1,3 +1,4 @@
+package com.unitconverter.app;
 import java.util.Scanner;
 
 public class UnitConverter {

@@ -1,4 +1,4 @@
-package Weight;
+package conversion.weight;
 
 public class Kilogram {
 

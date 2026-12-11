@@ -1,4 +1,4 @@
-package Time;
+package conversion.time;
 
 public class Minute {
     
