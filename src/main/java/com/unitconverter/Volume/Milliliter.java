@@ -4,7 +4,6 @@ public class Milliliter {
 
    public double milliliterToLiter(double ml) {
       return ml / 1000;
-
    }
 
    public double milliliterToCubicFoot(double ml) {
